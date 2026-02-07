@@ -1,0 +1,1 @@
+export { useCharacterDetail } from './useCharacterDetail';
